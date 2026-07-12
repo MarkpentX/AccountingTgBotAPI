@@ -18,6 +18,8 @@ Backend powering a complete Telegram accounting ecosystem.
 AccountingTgBotAPI is a production-oriented FastAPI backend that powers
 a multi-user accounting Telegram bot.
 
+
+
 It exposes REST endpoints for:
 
 -   👥 Users & Workers
